@@ -1,0 +1,38 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+  font-size: 10px;
+}
+
+body {
+  font-family: sans-serif;
+  font-size: 16px;
+}
+
+code {
+  font-family: monospace;
+  font-size: 16px;
+}
+
+
+a {
+  color: unset;
+  text-decoration: unset;
+}
+
+
+::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+}
+
+* {
+  scrollbar-width: none;
+  scrollbar-color: transparent transparent;
+}

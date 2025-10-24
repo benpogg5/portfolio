@@ -1,0 +1,215 @@
+@font-face {
+  font-family: Inter;
+  src: url("./assets/fonts/Inter.ttf");
+}
+
+/* colores */
+
+.dark {
+  --background-color: hsl(0, 0%, 5%);
+  --text-color: hsl(0, 0%, 95%);
+  --background-gradient: radial-gradient(
+    circle at 50% -20%,
+    hsl(0, 0%, 20%),
+    hsl(0, 0%, 5%)
+  );
+}
+
+.light {
+  --background-color: hsl(0, 0%, 95%);
+  --text-color: hsl(0, 0%, 5%);
+  --background-gradient: radial-gradient(
+    circle at 50% -20%,
+    hsl(0, 0%, 95%),
+    hsl(0, 0%, 85%)
+  );
+}
+
+/* generales */
+
+.app {
+  color: var(--text-color);
+  background-color: var(--background-color);
+
+  background: var(--background-gradient);
+
+  min-height: 100dvh;
+
+  transition: 0.5s;
+
+  font-family: Inter, sans-serif;
+}
+
+.icon {
+  width: 1em;
+  height: auto;
+  aspect-ratio: 1/1;
+  object-fit: contain;
+}
+
+.main {
+  width: 100%;
+  max-width: 700px;
+
+  padding: 10px;
+  margin: 0 auto;
+  padding-top: 100px;
+}
+
+/* estilo del texto */
+
+.title {
+  font-size: 48px;
+}
+
+.subtitle {
+  font-size: 32px;
+  margin-bottom: 0.5em;
+}
+
+.text {
+  font-size: 16px;
+  max-width: 60ch;
+  opacity: 90%;
+  margin-bottom: 5px;
+}
+
+/* lista de contacto */
+
+.contact-list {
+  list-style: none;
+
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1em;
+
+  font-size: 24px;
+}
+
+/* secciones */
+
+section {
+  margin-bottom: 200px;
+}
+
+section:last-of-type {
+  margin-bottom: 100px;
+}
+
+
+/* proyectos */
+
+
+/* barra de filtros */
+
+.filter-bar {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 2px 1em;
+  
+  width: fit-content;
+
+  border: 1px solid var(--text-color);
+  border-radius: 1.5em;
+
+  flex: 0 0 0;
+}
+
+.filter .check {
+  display: none;
+}
+
+.filter {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 18px;
+  padding: 2px;
+
+  cursor: pointer;
+  border: 1px solid var(--text-color);
+  border-radius: 1.5em;
+
+  transition: 0.2s;
+  overflow: hidden;
+}
+
+.filter.checked {
+  color: var(--background-color);
+  background-color: var(--text-color);
+}
+
+.project-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+/* tarjeta de proyecto */
+
+.project-card {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 1em;
+  padding: 1em;
+
+  width: 100%;
+  border: 1px solid var(--text-color);
+  border-radius: 1.5em;
+  background-color: hsla(0, 0%, 20%, 0.5);
+  transition: 0.2s;
+}
+
+.light .project-card {
+  background-color: hsla(0, 0%, 90%, 0.5);
+}
+
+.project-image {
+  flex: 0 0 250px;
+  border-radius: 1.5em;
+  aspect-ratio: 4/3;
+  overflow: hidden;
+  object-fit: cover;
+  margin: 0 auto;
+  box-shadow: 5px 5px 10px hsla(0, 0%, 10%, 0.5);
+}
+
+.project-data {
+  flex: 1;
+  min-width: 200px;
+}
+
+.project-data .name {
+  font-size: 24px;
+  margin-bottom: 0.5em;
+}
+
+/**/
+
+.picture {
+  flex: 0 0 40%;
+  display: block;
+  margin: 0 auto;
+  border-radius: 1.5em;
+  overflow: hidden;
+  object-fit: cover;
+  box-shadow: 5px 5px 10px hsla(0, 0%, 10%, 0.5);
+}
+
+.about .content-div {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 1em;
+}
+
+.content-div > div {
+  flex: 1;
+}
